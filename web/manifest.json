@@ -1,0 +1,12 @@
+{
+  "name": "Pocket Arcade",
+  "short_name": "Arcade",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F7F6FC",
+  "theme_color": "#6C5CE7",
+  "description": "Tic-Tac-Toe and Memory Match mini-games",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": []
+}
